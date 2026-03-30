@@ -1,0 +1,14 @@
+body {
+  font-family: Arial, sans-serif;
+  background-color: #f0f0f0;
+}
+```
+
+**`.gitignore`** — у корені папки:
+```
+node_modules/
+dist/
+build/
+.env
+*.log
+.DS_Store
